@@ -1,34 +1,44 @@
 # Vitor Mariano
 
-**Backend Developer · PHP & Laravel · REST APIs · Software Architecture**
+**Desenvolvedor Backend · PHP & Laravel · APIs REST · Arquitetura de Software**
 
-I build and maintain corporate software, focusing on backend development, system integrations, and maintainable code.
+Atuo no desenvolvimento e evolução de sistemas corporativos,
+com foco em desenvolvimento backend, integração entre sistemas,
+segurança e qualidade de código.
 
-[Portfolio](https://www.vitormariano.dev.br) · [LinkedIn](https://www.linkedin.com/in/vitor-mariano-developer/)
+[Portfólio](https://www.vitormariano.dev.br) · [LinkedIn](https://www.linkedin.com/in/vitor-mariano-developer/)
 
-## About me
+## Sobre mim
 
-My background in IT infrastructure and support gives me a broader perspective on software development and production environments. I have experience in the port, education, finance, and insurance sectors.
+Minha trajetória na tecnologia começou em infraestrutura e
+suporte de TI, evoluindo para o desenvolvimento de software
+com foco em backend.
 
-## Technical focus
+Tenho experiência em sistemas corporativos nos segmentos
+portuário, educacional, financeiro e de seguros.
 
-- **Backend:** PHP, Laravel, REST APIs
-- **Data:** PostgreSQL, MySQL, Redis
-- **Architecture:** Clean Architecture, SOLID, design patterns
-- **Quality:** PHPUnit, PHPStan, automated testing
-- **Tools:** Docker, Linux, Git, CI/CD
+Busco construir soluções confiáveis, organizadas e de fácil
+manutenção, aplicando boas práticas de engenharia de software.
+
+## Competências técnicas
+
+- **Backend:** PHP, Laravel, APIs REST
+- **Banco de dados e cache:** PostgreSQL, MySQL, Redis
+- **Arquitetura:** Clean Architecture, SOLID, Design Patterns
+- **Qualidade de código:** PHPUnit, PHPStan, testes automatizados
+- **Infraestrutura e ferramentas:** Docker, Linux, Git, CI/CD
 - **Frontend:** Vue.js, JavaScript
 
-## Selected projects
+## Projetos selecionados
 
-| Project | Description |
+| Projeto | Descrição |
 | --- | --- |
-| [Task Manager API](https://github.com/vitor-mpereira/task-manager) | Backend for a task management application. |
-| [Task Manager Web](https://github.com/vitor-mpereira/task-manager-web) | Vue.js interface for task management. |
-| [Banking API](https://github.com/vitor-mpereira/banking-api) | Banking-related software project. |
-| [AI Receipt](https://github.com/vitor-mpereira/ia-receipt) | AI-assisted extraction of data from bank receipts. |
-| [SOLID Principles in PHP](https://github.com/vitor-mpereira/solid-principles-php) | Practical exploration of SOLID principles in PHP. |
+| [Task Manager API](https://github.com/vitor-mpereira/task-manager) | Backend para gerenciamento de tarefas. |
+| [Task Manager Web](https://github.com/vitor-mpereira/task-manager-web) | Interface em Vue.js integrada à API de gerenciamento de tarefas. |
+| [Banking API](https://github.com/vitor-mpereira/banking-api) | Projeto de desenvolvimento de software voltado ao segmento financeiro. |
+| [AI Receipt](https://github.com/vitor-mpereira/ia-receipt) | Extração de dados de comprovantes bancários utilizando inteligência artificial. |
+| [SOLID Principles in PHP](https://github.com/vitor-mpereira/solid-principles-php) | Aplicação prática dos princípios SOLID utilizando PHP. |
 
 ---
 
-[Explore my repositories](https://github.com/vitor-mpereira?tab=repositories)
+[Explorar todos os meus repositórios](https://github.com/vitor-mpereira?tab=repositories)
