@@ -31,13 +31,11 @@ manutenção, aplicando boas práticas de engenharia de software.
 
 ## Projetos selecionados
 
-| Projeto | Descrição |
-| --- | --- |
-| [Task Manager API](https://github.com/vitor-mpereira/task-manager) | Backend para gerenciamento de tarefas. |
-| [Task Manager Web](https://github.com/vitor-mpereira/task-manager-web) | Interface em Vue.js integrada à API de gerenciamento de tarefas. |
-| [Banking API](https://github.com/vitor-mpereira/banking-api) | Projeto de desenvolvimento de software voltado ao segmento financeiro. |
-| [AI Receipt](https://github.com/vitor-mpereira/ia-receipt) | Extração de dados de comprovantes bancários utilizando inteligência artificial. |
-| [SOLID Principles in PHP](https://github.com/vitor-mpereira/solid-principles-php) | Aplicação prática dos princípios SOLID utilizando PHP. |
+| Projeto | O que demonstra | Links |
+| --- | --- | --- |
+| **MetaVaga** | Plataforma de estudos para concursos com ciclos, registro de questões, revisão espaçada e relatórios por matéria. Backend em Laravel com isolamento de dados entre contas e testes automatizados. | [Aplicação](https://concurso-tracker.vitormariano.dev.br/login) · [Conta de teste no portfólio](https://www.vitormariano.dev.br/#projects) |
+| **Task Manager** | Kanban diário com Dashboard e histórico de tarefas. API REST em Laravel com autenticação Sanctum, validação de transições e documentação Swagger, integrada a um frontend Vue 3. | [Aplicação](https://kanban.vitormariano.dev.br/) · [API](https://github.com/vitor-mpereira/task-manager) · [Frontend](https://github.com/vitor-mpereira/task-manager-web) |
+| **Sistema de Enquetes** | Votação pública sem cadastro, resultados por opção e painel administrativo para criação e moderação de enquetes. | [Aplicação](https://polls.vitormariano.dev.br/) · [Código](https://github.com/vitor-mpereira/polls-system-web) |
 
 ---
 
